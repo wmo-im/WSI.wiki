@@ -60,3 +60,4 @@ The following milestones are proposed to complete the transition. Implementation
 **Issues**
 * [NWP readiness to process data with WSI+TSI](https://github.com/wmo-im/WSI/issues/3)
 * [NWP readiness to process data with only WSI](https://github.com/wmo-im/WSI/issues/4)
+* [non-NWP software adaptation to WSI](https://github.com/wmo-im/WSI/issues/5)
