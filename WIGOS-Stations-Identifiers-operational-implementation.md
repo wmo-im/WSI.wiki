@@ -10,10 +10,10 @@ _**To provide users the ability to publish metadata of a WIGOS station on OSCAR/
 
 # 2. Activity areas
 
-The implementation requires the following areas to be addressed across the systems that each area is impacting.
+The following activity areas need to be addressed for the WSI implementation with a focus on resolving the issues across the systems that each area is impacting.
 
 ## 2.1. Procedure to assign WSI to new stations
-Clear procedures are needed for the Members to be able to assign WSI to new stations. In this respect each Member shall develop a WSI national schema complying with the Manual on the WMO Integrated Global Observing System (WMO-No. 1160). To facilitate the process WMO Secretariat will provide some guidance material and sample schemas that can be adopted by Members. 
+Clear procedures are needed for the Members to be able to assign WSI to new stations. In this respect, each Member shall develop a WSI national schema complying with the Manual on the WMO Integrated Global Observing System (WMO-No. 1160). To facilitate the process WMO Secretariat will provide some guidance material and sample schemas that can be adopted by Members. 
 
 ## 2.2. Encoding BUFR/CREX messages with WSI
 Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter “Reporting of WIGOS Station identifier in BUFR/CREX messages” (37992/2017/OBS/WIS/DRMM/DRC/WIGOS/ID) Members are required to encode messages following those guidance, the B/C regulations and the BUFR/CREX regulations in the Manual on Codes Vol. I.2. GISCs have the role of facilitating the adoption of WSI by supporting National Centers (NCs) in their area of responsibility in the encoding of WSI.
