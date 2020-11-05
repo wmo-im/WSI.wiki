@@ -12,7 +12,7 @@ _**To provide users the ability to publish metadata of a WIGOS station on OSCAR/
 
 ## 2. Activities
 
-The following activities need to be addressed for the WSI implementation with a focus on resolving the issues across the systems that each activity is impacting.
+The following activities need to be completed for the WSI implementation with a focus on resolving the issues across the systems that each activity is impacting.
 
 ### 2.1. Procedure to assign WSI to new stations
 There is a large degree of freedom for the Members to decide the schema of WSI. Therefore clear procedures are needed for the Members to be able to assign WSI to new stations. In this respect, each Member shall develop a WSI national schema complying with the [Manual on WIGOS](https://library.wmo.int/doc_num.php?explnum_id=10145) and following the guidance in the [Guide on WIGOS](https://library.wmo.int/doc_num.php?explnum_id=10040).
@@ -20,7 +20,25 @@ There is a large degree of freedom for the Members to decide the schema of WSI. 
 Issues.
 
 ### 2.2. Encoding BUFR/CREX messages with WSI
-Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter “Reporting of WIGOS Station identifier in BUFR/CREX messages” (37992/2017/OBS/WIS/DRMM/DRC/WIGOS/ID) Members are required to encode messages following those guidance, the B/C regulations and the BUFR/CREX regulations in the Manual on Codes Vol. I.2. GISCs have the role of facilitating the adoption of WSI by supporting National Centers (NCs) in their area of responsibility in the encoding of WSI.
+Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter [Reporting of WIGOS Station identifier in BUFR/CREX messages](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbS7WVjkyAxGgMkhNTsJQ_4BwCvRo55WOuv4B5UvQgBKZQ?e=zHck9O) 
+
+* Where to place WSI
+When Members report data using BUFR/CREX templates defined in B/C Regulations (Section d, Part C, Volume I.2 of the Manual on Codes) or other BUFR/CREX sequences suitable for reporting specific data sets and include the WSI, the sequence for reporting WSI (3 01 150) should be placed before the BUFR/CREX templates or other BUFR/CREX sequences in BUFR/CREX messages.
+
+* How to encode WSI
+When Members report data from observation sites that have traditional station identifiers, such as WMO block number (0 01 001)/WMO station number (0 01 002) and buoy platform identifier (0 01 005), they should also be reported in addition to corresponding WSI (3 01 150), to ensure the continuity of data use. On the other hand, the traditional station identifiers should be reported as "missing" when observation sites do not have the traditional identifiers.
+
+* Versions applicable 
+BUFR/CREX messages that include the sequence for reporting WSI (3 01 150) should have master table version number 28 or later, because the sequence 3 01 150 is not defined in the tables with version numbers before 28.
+
+* Advanced notification
+Members should issue advanced notification at least three months before they start distributing new reports that include both traditional station identifier and WSI (3 01 150), clearly stating the date of change, WSI, corresponding traditional station identifiers (when available), and new and existing bulletin headings. All Members will be notified of these changes through METNO messages defined by the Manual on GTS and as an entry of Operational Newsletter.
+
+* Distribution not parallel
+Parallel distribution of BUFR/CREX messages with and without WSI (3 01 150), which consists of same contents, is discouraged, as the messages coded in conformity to the practice in (2) above, satisfies user requirements and duplicated reporting of same contents could cause confusion for users.
+
+Issues.
+
 
 ### 2.3. Adaptation of GTS message switching software
 GTS message switching software operated by NCs, RTHs and GISCs has to be able to operate with a mixture of messages having and not having the WSI. Guidance on how to compose bulletins from mixed WSI and non-WSI messages has to be provided. The GTS message switching software in all the WIS Centres has to be adapted in compliance with the guidance that will be provided.  
