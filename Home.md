@@ -44,20 +44,19 @@ Parallel distribution of BUFR/CREX messages with and without WSI (3 01 150), whi
 
 **Issues**
 
-1. [WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
+* [WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
 
 ### 2.3. Adaptation of GTS message switching software
 GTS message switching software operated by NCs, RTHs and GISCs has to be able to operate with a mixture of messages having and not having the WSI. Guidance on how to compose bulletins from mixed WSI and non-WSI messages has to be provided. The GTS message switching software in all the WIS Centres has to be adapted in compliance with the guidance that will be provided.  
 
 **Issues**
 
-1. [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
-
+* [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
 
 ### 2.4. Adaptation of users’ and NWP software and systems
 The ecosystem of users’ software designed to work with the Traditional Station Identifier (TSI) requires significant adaptations to be able to make use of the WSI schema. The transition from TSI to WSI is made gradual by the requirement to have the WSI in addition to the TSI in the BUFR messages. The presence of both TSI and WSI in the data allows legacy systems to work using the TSI without any need for changes. Similar considerations apply to NWP software and systems. 
 The following milestones are proposed to complete the transition. Implementation of “Exchange WSI BUFR on GTS” (C. below) is conditional (to a large extent) to the implementation of “Software to process WSI” (D. below) due to the risk of losing data, that currently being shared internationally if the majority of NWP Centres are not ready to use BUFR with WSI.
 
 **Issues**
-
+* [NWP readiness to process data with WSI+TSI](https://github.com/wmo-im/WSI/issues/3)
 
