@@ -6,7 +6,7 @@ According to the [Manual on WIGOS](https://library.wmo.int/doc_num.php?explnum_i
 
 **WIGOS operational implementation requirement**
 
-_**To provide users the ability to publish metadata of a station on OSCAR/surface and to exchange data on WIS. The data of a station exchanged on WIS shall be linked with the record of the same station on OSCAR/surface to enable the required monitoring capabilities currently implemented in [wdqms.wmo.int](https://wdqms.wmo.int).**_
+_**To provide users the ability to publish metadata of a WIGOS station on OSCAR/surface and to exchange data on WIS. The data of a station exchanged on WIS shall be linked with the record of the same station on OSCAR/surface to enable the required monitoring capabilities currently implemented in [wdqms.wmo.int](https://wdqms.wmo.int).**_
 
 # 2. Activity areas
 
