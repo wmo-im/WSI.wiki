@@ -38,7 +38,8 @@ BUFR/CREX messages that include the sequence for reporting WSI (3 01 150) should
 
 Members should issue advanced notification at least three months before they start distributing new reports that include both traditional station identifier and WSI (3 01 150), clearly stating the date of change, WSI, corresponding traditional station identifiers (when available), and new and existing bulletin headings. All Members will be notified of these changes through METNO messages defined by the Manual on GTS and as an entry of Operational Newsletter.
 
-* Distribution not parallel
+* **Distribution not parallel**
+
 Parallel distribution of BUFR/CREX messages with and without WSI (3 01 150), which consists of same contents, is discouraged, as the messages coded in conformity to the practice in (2) above, satisfies user requirements and duplicated reporting of same contents could cause confusion for users.
 
 Issues.
