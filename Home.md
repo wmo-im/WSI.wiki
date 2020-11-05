@@ -19,6 +19,8 @@ There is a large degree of freedom for the Members to decide the schema of WSI. 
 
 **Issues**
 
+* [Secretariat vs. national WSI schemas for GOS stations](https://github.com/wmo-im/WSI/issues/6)
+
 ### 2.2. Encoding BUFR/CREX messages with WSI
 Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter [Reporting of WIGOS Station identifier in BUFR/CREX messages](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbS7WVjkyAxGgMkhNTsJQ_4BwCvRo55WOuv4B5UvQgBKZQ?e=zHck9O) 
 
