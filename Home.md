@@ -3,6 +3,15 @@
 The purpose of this wiki is to clarify the requirements for the implementation of WIGOS Stations Identifiers in the data exchange and to discuss suitable solutions for the implementation and monitoring of WSIs. 
 The operational implementation of WSI is a complex operation affecting a significant number of systems and activities across WIS, WIGOS, GDPFS, and Members' operations. 
 
+## List of issues
+The following issues are considered in the context of the implementation activities in the following chapters. They are listed here for convenience.
+* [Secretariat vs. national WSI schemas for GOS stations](https://github.com/wmo-im/WSI/issues/6)
+* [WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
+* [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
+* [NWP readiness to process data with WSI+TSI](https://github.com/wmo-im/WSI/issues/3)
+* [NWP readiness to process data with only WSI](https://github.com/wmo-im/WSI/issues/4)
+* [non-NWP software adaptation to WSI](https://github.com/wmo-im/WSI/issues/5)
+
 ## 1. General requirements
 According to the [Manual on WIGOS](https://library.wmo.int/doc_num.php?explnum_id=10145) **WMO observing stations and platforms shall be uniquely identified by a WIGOS station identifier**. This includes also WWW/GOS data that since July 2016 are uniquely identified by WSI and not anymore by the WMO block/station number. At the same time all the content of Vol. A as of 1st July 2016 was loaded in [OSCAR/surface](https://oscar.wmo.int/surface/#/) and WSI was assigned to all the stations by the Secretariat according to the guidance provided in the [Guide on WIGOS](https://library.wmo.int/doc_num.php?explnum_id=10040).
 
