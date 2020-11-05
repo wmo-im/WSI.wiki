@@ -22,16 +22,20 @@ Issues.
 ### 2.2. Encoding BUFR/CREX messages with WSI
 Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter [Reporting of WIGOS Station identifier in BUFR/CREX messages](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbS7WVjkyAxGgMkhNTsJQ_4BwCvRo55WOuv4B5UvQgBKZQ?e=zHck9O) 
 
-* Where to place WSI
+* **Where to place WSI**
+
 When Members report data using BUFR/CREX templates defined in B/C Regulations (Section d, Part C, Volume I.2 of the Manual on Codes) or other BUFR/CREX sequences suitable for reporting specific data sets and include the WSI, the sequence for reporting WSI (3 01 150) should be placed before the BUFR/CREX templates or other BUFR/CREX sequences in BUFR/CREX messages.
 
-* How to encode WSI
+* **How to encode WSI**
+
 When Members report data from observation sites that have traditional station identifiers, such as WMO block number (0 01 001)/WMO station number (0 01 002) and buoy platform identifier (0 01 005), they should also be reported in addition to corresponding WSI (3 01 150), to ensure the continuity of data use. On the other hand, the traditional station identifiers should be reported as "missing" when observation sites do not have the traditional identifiers.
 
-* Versions applicable 
+* **Versions applicable** 
+
 BUFR/CREX messages that include the sequence for reporting WSI (3 01 150) should have master table version number 28 or later, because the sequence 3 01 150 is not defined in the tables with version numbers before 28.
 
-* Advanced notification
+* **Advanced notification**
+
 Members should issue advanced notification at least three months before they start distributing new reports that include both traditional station identifier and WSI (3 01 150), clearly stating the date of change, WSI, corresponding traditional station identifiers (when available), and new and existing bulletin headings. All Members will be notified of these changes through METNO messages defined by the Manual on GTS and as an entry of Operational Newsletter.
 
 * Distribution not parallel
