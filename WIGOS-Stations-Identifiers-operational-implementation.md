@@ -1,0 +1,1 @@
+The purpose of this wiki is to clarify the requirements for the implementation of WIGOS Stations Identifiers in the data exchange and to discuss suitable solutions for the implementation and monitoring of WSIs. 
