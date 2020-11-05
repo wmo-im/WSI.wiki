@@ -43,7 +43,7 @@ Members should issue advanced notification at least three months before they sta
 Parallel distribution of BUFR/CREX messages with and without WSI (3 01 150), which consists of same contents, is discouraged, as the messages coded in conformity to the practice in (2) above, satisfies user requirements and duplicated reporting of same contents could cause confusion for users.
 
 Issues.
-
+[WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
 
 ### 2.3. Adaptation of GTS message switching software
 GTS message switching software operated by NCs, RTHs and GISCs has to be able to operate with a mixture of messages having and not having the WSI. Guidance on how to compose bulletins from mixed WSI and non-WSI messages has to be provided. The GTS message switching software in all the WIS Centres has to be adapted in compliance with the guidance that will be provided.  
