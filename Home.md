@@ -6,6 +6,7 @@ The operational implementation of WSI is a complex operation affecting a signifi
 ## List of issues
 The following issues are considered in the context of the implementation activities in the following chapters. They are listed here for convenience.
 * [Secretariat vs. national WSI schemas for GOS stations](https://github.com/wmo-im/WSI/issues/6)
+* [Missing link between BUFR data and OSCAR/surface records](https://github.com/wmo-im/WSI/issues/7)
 * [WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
 * [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
 * [NWP readiness to process data with WSI+TSI](https://github.com/wmo-im/WSI/issues/3)
@@ -29,6 +30,7 @@ There is a large degree of freedom for the Members to decide the schema of WSI. 
 **Issues**
 
 * [Secretariat vs. national WSI schemas for GOS stations](https://github.com/wmo-im/WSI/issues/6)
+* [Missing link between BUFR data and OSCAR/surface records](https://github.com/wmo-im/WSI/issues/7)
 
 ### 2.2. Encoding BUFR/CREX messages with WSI
 Encoding of BUFR/CREX messages have to follow the guidance provided in the circular letter [Reporting of WIGOS Station identifier in BUFR/CREX messages](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EbS7WVjkyAxGgMkhNTsJQ_4BwCvRo55WOuv4B5UvQgBKZQ?e=zHck9O) 
