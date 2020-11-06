@@ -9,6 +9,7 @@ The following issues are considered in the context of the implementation activit
 * [Missing link between BUFR data and OSCAR/surface records](https://github.com/wmo-im/WSI/issues/7)
 * [WSI encoding in BUFR](https://github.com/wmo-im/WSI/issues/1)
 * [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
+* [metno and Vol C1 for stations with WSI](https://github.com/wmo-im/WSI/issues/8)
 * [NWP readiness to process data with WSI+TSI](https://github.com/wmo-im/WSI/issues/3)
 * [NWP readiness to process data with only WSI](https://github.com/wmo-im/WSI/issues/4)
 * [non-NWP software adaptation to WSI](https://github.com/wmo-im/WSI/issues/5)
@@ -65,6 +66,7 @@ GTS message switching software operated by NCs, RTHs and GISCs has to be able to
 **Issues**
 
 * [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
+* [metno and Vol C1 for stations with WSI](https://github.com/wmo-im/WSI/issues/8)
 
 ### 2.4. Adaptation of users’ and NWP software and systems
 The ecosystem of users’ software designed to work with the Traditional Station Identifier (TSI) requires significant adaptations to be able to make use of the WSI schema. The transition from TSI to WSI is made gradual by the requirement to have the WSI in addition to the TSI in the BUFR messages. The presence of both TSI and WSI in the data allows legacy systems to work using the TSI without any need for changes. Similar considerations apply to NWP software and systems. 
