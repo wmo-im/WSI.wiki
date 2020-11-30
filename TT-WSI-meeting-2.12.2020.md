@@ -7,7 +7,7 @@ Wednesday 2 December 2020 12h UTC
 MS Teams
 
 ## Attendees (Draft)
-TT-WSI Members
+## TT-WSI Members
 - Ioannis Mallas (Lead TT-WSI)
 - Mark Francis (UK)
 - Benjamin Saclier (France)
@@ -15,13 +15,13 @@ TT-WSI Members
 - Jose Mauro de Rezende (Brazil) 
 - Jan Osuski (HMEI)
 
-Other invited experts
+## Other invited experts
 - Remy Giraud (Chair SC-IMT)
 - Büßelberg Thorsten (Chair ET-OM)
 - Jitsuko Hasegawa (Chair ET-Data)
 - Tanja Kleinert (Chair ET-WT)
 
-Secretariat
+## Secretariat
 - Enrico Fucile
 - Timo Proescholdt
 - Anna Milan
