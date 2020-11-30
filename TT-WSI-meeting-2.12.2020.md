@@ -6,7 +6,7 @@ Wednesday 2 December 2020 12h UTC
 
 MS Teams
 
-## Attendees
+## Attendees (Draft)
 TT-WSI Members
 - Ioannis Mallas (Lead TT-WSI)
 - Mark Francis (UK)
