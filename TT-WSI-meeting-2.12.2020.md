@@ -22,11 +22,12 @@ MS Teams
 - Tanja Kleinert (Chair ET-WT)
 
 ### Secretariat
+- Peiliang Shi
 - Enrico Fucile
 - Timo Proescholdt
 - Anna Milan
 - Xiaoxia Chen
-- Peiliang Shi
+
 
 ## Agenda (Draft)
 
