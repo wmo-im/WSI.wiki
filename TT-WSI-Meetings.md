@@ -1,1 +1,2 @@
--
+- [28.10.2020](https://github.com/wmo-im/WSI/wiki/28.10.2020)
+- [2.12.2020](https://github.com/wmo-im/WSI/wiki/2.12.2020)
