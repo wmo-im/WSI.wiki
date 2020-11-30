@@ -1,2 +1,2 @@
-- [28.10.2020](https://github.com/wmo-im/WSI/wiki/28.10.2020)
-- [2.12.2020](https://github.com/wmo-im/WSI/wiki/2.12.2020)
+- [28.10.2020](https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-28.10.2020)
+- [2.12.2020](https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-2.12.2020)
