@@ -13,4 +13,5 @@ The pre-existing stations have been assigned WSIs by WMO Secretariat with the fo
 |20004 | Ship identifier – issued nationally | 0: ship to which the identifier was most recently allocated on 1 July 2016  Any other positive number: to distinguish between different ships that used the same ship identifier at different times | Ship identifier  Example: the fictitious ship XY123AB would be represented by 0-20004-0-XY123AB|
 |20005 | AMDAR aircraft identifier | 0: aircraft to which the identifier was most recently issued on 1 July 2016  Any other number: to distinguish between different aircraft that used the same aircraft identifier at different times | Aircraft identifier Example: aircraft EU0246 would be represented by 0-20005-0-EU0246|
 
- 
+# What is a new station?
+It is a station for which a WSI has been issued after 1 July 2016, is not in Vol. A and does not have an *official* TSI.
