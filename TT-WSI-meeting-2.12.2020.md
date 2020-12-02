@@ -31,7 +31,7 @@ MS Teams
 
 ## Agenda (Draft)
 
-1. Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/28.10.2020)
+1. Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-28.10.2020)
 1. Current situation on GTS
 1. How new stations shall exchange data on GTS
 1. How old stations shall exchange data on GTS
