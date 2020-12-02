@@ -9,20 +9,17 @@ MS Teams
 ## Attendees (Draft)
 ### TT-WSI Members
 - Ioannis Mallas (Lead TT-WSI)
-- Mark Francis (UK)
 - Benjamin Saclier (France)
 - Kai-Thorsten Wirt (Germany)
 - Jose Mauro de Rezende (Brazil) 
 - Jan Osuski (HMEI)
 
 ### Other invited experts
-- Remy Giraud (Chair SC-IMT)
 - Büßelberg Thorsten (Chair ET-OM)
 - Jitsuko Hasegawa (Chair ET-Data)
 - Tanja Kleinert (Chair ET-WT)
 
 ### Secretariat
-- Peiliang Shi
 - Enrico Fucile
 - Timo Proescholdt
 - Anna Milan
