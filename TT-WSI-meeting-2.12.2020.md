@@ -44,7 +44,7 @@ Enrico presented the wiki page on the WSI operational implementation and the lis
 - [Secretariat vs. national WSI schemas for GOS stations](https://github.com/wmo-im/WSI/issues/6)
 - [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
 
-The current situation on GTS has been presented by Ioannis. 
+The current situation on GTS has been presented by Ioannis using the following table reporting which Countries are exchanging data with WSI on GTS.
 
 | Country | Traditional ID | WSI | 301150 | 
 | --- | --- | --- | --- |
@@ -57,8 +57,13 @@ The current situation on GTS has been presented by Ioannis.
 | Cyprus | yes | yes| |
 | Hungary | yes | yes| |
 
-## Decisions
+Ioannis presented the following file [WSI data on GTS](https://github.com/wmo-im/WSI/files/5628983/WSI_cases.1.xlsx) containing a list of the stations sending data with WSI on GTS. According to the analysis from ECMWF there are 450 stations sending synop data on GTS with the WSI.
+The team discussed the fact that this is a significant number of stations. 
+It was highlighted that several NWP Centres are not ready to process data with WSI and that they may not be ready by 2022 as for the WIGOS Operational Plan.
 
 ## Actions
+- TT-WSI-2-A1 Analyse [WSI data on GTS](https://github.com/wmo-im/WSI/files/5628983/WSI_cases.1.xlsx) to find out if there are any WSIs not registered on OSCAR and GTS headings not compliant with GTS Manual (Ioannis, Enrico, Timo)
+- TT-WSI-2-A2 Start drafting a survey for NWP Centres.
 
 ## Next meeting
+before Christmas holidays
