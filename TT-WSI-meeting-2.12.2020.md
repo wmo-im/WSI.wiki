@@ -45,7 +45,9 @@ Enrico presented the wiki page on the WSI operational implementation and the lis
 - [GTS bulletins compilation with WSI and TSI messages](https://github.com/wmo-im/WSI/issues/2)
 
 The current situation on GTS has been presented by Ioannis. 
+
 | Country | Traditional ID | WSI | 301150 | 
+| --- | --- | --- | --- |
 | Brazil  | yes            | yes | yes    |
 | Switzerland | yes | yes | yes |
 | Israel | yes | yes | |  
