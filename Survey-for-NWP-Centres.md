@@ -1,0 +1,1 @@
+The survey will be focused on the preparedness of NWP Centres to process the data from stations that are already exchanging data with WSI on GTS. A list of those stations at today can be found here [WSI_on_GTS](https://github.com/wmo-im/WSI/blob/master/documents/WSI_on_GTS_17122020.csv).
