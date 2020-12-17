@@ -1,8 +1,9 @@
 The survey will be focused on the preparedness of NWP Centres to process the data from stations that are already exchanging data with WSI on GTS. A list of those stations at today can be found here [WSI_on_GTS](https://github.com/wmo-im/WSI/blob/master/documents/WSI_on_GTS_17122020.csv).
 
-Introduction will explain what is TSI and WSI and some of the provisions around WSI.
+## Background 
+Here we explain what is TSI and WSI and some provisions around WSI.
 
-## **Proposed questions**
+## Proposed questions
 
 1. In which of the following types of applications are you using surface observations in BUFR ?
 * NWP
