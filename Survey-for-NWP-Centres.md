@@ -8,7 +8,7 @@ Here we explain what is TSI and WSI and some provisions around WSI.
 1. In which of the following types of applications are you using surface observations in BUFR ?
 * NWP
 * nowcast
-* maps
+* maps ?
 * database
 * other (specify)
 
