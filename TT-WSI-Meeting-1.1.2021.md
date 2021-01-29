@@ -31,6 +31,10 @@ MS Teams
 1. Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-18.12.2020)
 1. Survey for NWP Centres
 
+## Documents
+
+[Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
+
 ## Notes
 
 ## Open actions
