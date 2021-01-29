@@ -6,7 +6,7 @@ Wednesday 2 December 2020 12h UTC
 
 MS Teams
 
-## Attendees (Draft)
+## Attendees 
 ### TT-WSI Members
 - Ioannis Mallas (Lead TT-WSI)
 - Benjamin Saclier (France)
@@ -26,7 +26,7 @@ MS Teams
 - Xiaoxia Chen
 
 
-## Agenda (Draft)
+## Agenda 
 
 1. Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-28.10.2020)
 1. Survey for NWP Centres
