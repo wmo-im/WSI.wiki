@@ -1,7 +1,7 @@
 The survey will be focused on the preparedness of NWP Centres to process the data from stations that are already exchanging data with WSI on GTS. A list of those stations at today can be found here [WSI_on_GTS](https://github.com/wmo-im/WSI/blob/master/documents/WSI_on_GTS_17122020.csv).
 
 ## Draft of the survey 
-[Survey on the operational implementation of WIGOS Station Identifiers.docx](https://github.com/wmo-im/WSI/blob/master/documents/Survey%20on%20the%20operational%20implementation%20of%20WIGOS%20Station%20Identifiers.docx)
+[Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
 
 ## Background 
 Here we explain what is TSI and WSI and some provisions around WSI.
