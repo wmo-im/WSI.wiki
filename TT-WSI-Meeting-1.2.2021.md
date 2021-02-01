@@ -37,14 +37,14 @@ MS Teams
 [Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
 
 ## Notes (draft)
-# Review of actions from previous meeting 
+### Review of actions from previous meeting 
 - TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (TT-WSI)
 The Team decided to discuss the organization of a WSI workshop at the next meeting. 
 - TT-WSI-2-A1 Analyse [WSI data on GTS](https://github.com/wmo-im/WSI/files/5628983/WSI_cases.1.xlsx) to find out if there are any WSIs not registered on OSCAR and GTS headings not compliant with GTS Manual (Ioannis, Enrico, Timo) (ongoing)
 - TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action)
 Timo issue and will check with Jose Mauro.
 
-# Survey
+### Survey
 The text of the survey was presented by Enrico. Comments received:
 1. Too many questions in the survey. This can undermine the number of respondents and the quality of answers. 
 1. It is important to address all the application areas and sending the survey only to GDPFS FPs may not reach all the interested people.
