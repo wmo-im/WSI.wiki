@@ -6,7 +6,7 @@ Monday 1 February 2021 12h UTC
 
 MS Teams
 
-## Attendees (Draft)
+## Attendees 
 ### TT-WSI Members
 - Ioannis Mallas (Lead TT-WSI)
 - Benjamin Saclier (France)
@@ -36,7 +36,7 @@ MS Teams
 
 [Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
 
-## Notes
+## Notes (draft)
 # Review of actions from previous meeting 
 - TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (TT-WSI)
 The Team decided to discuss the organization of a WSI workshop at the next meeting. 
