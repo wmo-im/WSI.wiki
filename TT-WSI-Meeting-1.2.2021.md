@@ -43,5 +43,4 @@ MS Teams
 - TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action)
 
 ## Next meeting
-
-End of January
+01 March (Monday), 12:00-13:00 UTC
