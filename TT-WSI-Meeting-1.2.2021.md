@@ -42,13 +42,13 @@ MS Teams
 
 ## Notes
 - TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (TT-WSI)
-1. Decision: to discuss it in the next meeting
+1. to discuss it in the next meeting
 - TT-WSI-2-A1 Analyse [WSI data on GTS](https://github.com/wmo-im/WSI/files/5628983/WSI_cases.1.xlsx) to find out if there are any WSIs not registered on OSCAR and GTS headings not compliant with GTS Manual (Ioannis, Enrico, Timo) (ongoing)
-**Decision: **
 1. to send it in a circular letter to PRs and cc to WIGOS FPs and WIS FPS
-1. to add the introduction at the beginning of the survey
-1. to present the survey in a table for better reading
+1. to add the introduction and objectives at the beginning of the survey
+1. to add the contact information for further information in the survey
+1. to present the 4 different categories in a table 
 - TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action)
-1. No further discussion on this
+1. Timo updates the progress of the issue and will check with Jose Mauro
 ## Next meeting
 01 March (Monday), 12:00-13:00 UTC
