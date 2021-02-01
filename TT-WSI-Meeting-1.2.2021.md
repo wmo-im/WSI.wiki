@@ -44,7 +44,7 @@ MS Teams
 - TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (TT-WSI)
 1. Decision: to discuss it in the next meeting
 - TT-WSI-2-A1 Analyse [WSI data on GTS](https://github.com/wmo-im/WSI/files/5628983/WSI_cases.1.xlsx) to find out if there are any WSIs not registered on OSCAR and GTS headings not compliant with GTS Manual (Ioannis, Enrico, Timo) (ongoing)
-# Decision: 
+**Decision: **
 1. to send it in a circular letter to PRs and cc to WIGOS FPs and WIS FPS
 1. to add the introduction at the beginning of the survey
 1. to present the survey in a table for better reading
