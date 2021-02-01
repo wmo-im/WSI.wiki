@@ -3,6 +3,8 @@ The survey will be focused on the preparedness of NWP Centres to process the dat
 ## Draft of the survey 
 [Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
 
+## [Focal Points](https://wmoomm.sharepoint.com/:x:/s/wmocpdb/ETHlu64bC_lHvgc2Ar2MXIUBVGhcnf8Qx1NxFlfFaR3Thg?e=PNR3km)
+
 ## Background 
 Here we explain what is TSI and WSI and some provisions around WSI.
 
