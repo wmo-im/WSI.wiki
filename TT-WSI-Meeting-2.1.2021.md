@@ -1,6 +1,6 @@
 ## Date/Time
 
-Monday 1 January 2021 12h UTC
+Monday 1 February 2021 12h UTC
 
 ## Location
 
