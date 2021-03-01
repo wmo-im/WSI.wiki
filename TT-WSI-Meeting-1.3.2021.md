@@ -33,7 +33,6 @@ MS Teams
 
 ## Documents
 
-
 ## Notes (draft)
 ### Review of actions from the previous meeting 
 - TT-WSI-4-A1. Modify the survey to ask the PR to provide an FP for WSI issues and to answer the survey. (Enrico, Ioannis)
@@ -48,6 +47,9 @@ to be done in the letter
 - TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action)
 
 ### Survey
+- Xiaoxia presented the current version of the [Survey](https://forms.office.com/Pages/ResponsePage.aspx?id=VL6m6odGxECYJ8BEvY6NPLCdjwCPHmdBkFC9Gi53cRJUMzNNSUk0M0dPR0xEVEQzR1M0OUxWNEpWMi4u)
+- A webpage for WSI Survey on WMO activity area is created. (in draft mode, not published)
+
 ## Decisions
 - The team approves the survey and the Secretariat will send it out in one month.
 
@@ -56,4 +58,4 @@ to be done in the letter
 - TT-WSI-5-A2. To send out the survey in one month. (Enrico)
 
 ## Next meeting
-29 March 2021
+29 March 2021, 12:00-13:00UTC
