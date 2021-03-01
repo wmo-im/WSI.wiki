@@ -22,8 +22,8 @@ MS Teams
 * Timo Proescholdt
 * Xiaoxia Chen
 ## Agenda
-Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-18.12.2020)
-Survey for NWP Centres
+* Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-18.12.2020)
+* Survey for NWP Centres
 
 ## Documents
 [Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
@@ -33,6 +33,7 @@ Review of actions from previous meeting
 TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (TT-WSI) The Team decided to discuss the organization of a WSI workshop at the next meeting.
 TT-WSI-2-A1 Analyse WSI data on GTS to find out if there are any WSIs not registered on OSCAR and GTS headings not compliant with GTS Manual (Ioannis, Enrico, Timo) (ongoing)
 TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action) Timo issue and will check with Jose Mauro.
+
 ## Survey
 The text of the survey was presented by Enrico. Comments received:
 
