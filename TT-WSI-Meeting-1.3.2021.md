@@ -37,6 +37,7 @@ MS Teams
 ## Notes (draft)
 ### Review of actions from the previous meeting 
 - TT-WSI-4-A1. Modify the survey to ask the PR to provide an FP for WSI issues and to answer the survey. (Enrico, Ioannis)
+to be done in the letter
 - TT-WSI-4-A2. Add climate application to the list in the survey. (Enrico)
 - TT-WSI-4-A3. Format the questionnaire in a tabular form to simplify the questions' view. (Enrico, Xiaoxia)
 - TT-WSI-4-A4. Add the WSI implementation timetable to the background material of the survey to make the Members aware of the timing. 
@@ -60,3 +61,4 @@ MS Teams
 - TT-WSI-1-A3 Resolve issue of the secondary key (Jose-Mauro, Timo) (no discussion on this action)
 
 ## Next meeting
+29 March 2021
