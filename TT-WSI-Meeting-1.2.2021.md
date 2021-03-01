@@ -6,26 +6,27 @@ MS Teams
 
 ## Attendees
 ### TT-WSI Members
-Ioannis Mallas (Lead TT-WSI)
-Benjamin Saclier (France)
-Kai-Thorsten Wirt (Germany)
-Jose Mauro de Rezende (Brazil)
-Jan Osuski (HMEI)
+* Ioannis Mallas (Lead TT-WSI)
+* Benjamin Saclier (France)
+* Kai-Thorsten Wirt (Germany)
+* Jose Mauro de Rezende (Brazil)
+* Jan Osuski (HMEI)
 ### Other invited experts
-Remy Giraud (Chair SC-IMT)
-Büßelberg Thorsten (Chair ET-OM)
-Jitsuko Hasegawa (Chair ET-Data)
-Tanja Kleinert (Chair ET-WT)
+* Remy Giraud (Chair SC-IMT)
+* Büßelberg Thorsten (Chair ET-OM)
+* Jitsuko Hasegawa (Chair ET-Data)
+* Tanja Kleinert (Chair ET-WT)
 ### Secretariat
-Enrico Fucile
-Luis Nunes
-Timo Proescholdt
-Xiaoxia Chen
+* Enrico Fucile
+* Luis Nunes
+* Timo Proescholdt
+* Xiaoxia Chen
 ## Agenda
 Review of actions from previous meeting (https://github.com/wmo-im/WSI/wiki/TT-WSI-Meeting-18.12.2020)
 Survey for NWP Centres
+
 ## Documents
-Survey on the operational implementation of WIGOS Station Identifiers.docx
+[Survey on the operational implementation of WIGOS Station Identifiers.docx](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EZRTXOwUWCNMitlfa2U6enwByjjXtw6a1Sh2tvoJXH4DIg?e=qKXne6)
 
 ## Notes (draft)
 Review of actions from previous meeting
