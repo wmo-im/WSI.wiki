@@ -35,11 +35,7 @@ MS Teams
 
 ## Notes (draft)
 ### Review of actions from the previous meeting 
-- TT-WSI-4-A1. Modify the survey to ask the PR to provide an FP for WSI issues and to answer the survey. (Enrico, Ioannis)
-to be done in the letter
-- TT-WSI-4-A2. Add climate application to the list in the survey. (Enrico, done)
-- TT-WSI-4-A3. Format the questionnaire in a tabular form to simplify the questions' view. (Enrico, Xiaoxia, done)
-- TT-WSI-4-A4. Add the WSI implementation timetable to the background material of the survey to make the Members aware of the timing. (Done)
+
 - TT-WSI-4-A5. Send survey in a circular letter to PRs and cc to WIGOS FPs and WIS FPS if possible. (Ongoing)
 
 - TT-WSI-3-A3. Discuss the organization of a workshop on WSI. (Deferred to next meeting)
