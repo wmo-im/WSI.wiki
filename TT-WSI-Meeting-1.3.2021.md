@@ -12,7 +12,6 @@ MS Teams
 - Benjamin Saclier (France)
 - Kai-Thorsten Wirt (Germany)
 - Jose Mauro de Rezende (Brazil) 
-- Mark Francis (UK)
 - Jan Osuski (HMEI)
 
 ### Other invited experts
@@ -24,7 +23,6 @@ MS Teams
 ### Secretariat
 - Enrico Fucile
 - Luis Nunes
-- Timo Proescholdt
 - Xiaoxia Chen
 
 
