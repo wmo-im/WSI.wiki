@@ -1,6 +1,6 @@
 ## Date/Time
 
-Monday 29 March 2021 12h UTC
+Monday 29 March 2021 11h-12h UTC
 
 ## Location
 
