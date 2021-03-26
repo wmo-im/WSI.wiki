@@ -43,4 +43,3 @@ MS Teams
 - TT-WSI-6-A2:
 
 ## Next meeting
-29 March 2021, 12:00-13:00UTC
