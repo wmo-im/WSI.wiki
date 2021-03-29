@@ -41,6 +41,11 @@ MS Teams
 1. Review of actions from the previous meeting
 * Survey will be sent out today or tomorrow. Deadline of the Survey, May 15.
 1. Discuss the organization of a workshop on WSI
+Participants
+- NWP Centers
+- some NMHS with some Regional Balance
+- Private Sector (Regional balance)
+- GISCs
 * workshop structure
 * what to achieve
 * (EF) who will be involved in the workshop?
