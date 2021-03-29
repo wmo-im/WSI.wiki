@@ -38,6 +38,15 @@ MS Teams
 ## Documents
 
 ## Notes (draft)
+1. Review of actions from the previous meeting
+* Survey will be sent out today or tomorrow. Deadline of the Survey, May 15.
+1. Discuss the organization of a workshop on WSI
+* workshop structure
+* what to achieve
+* (EF) who will be involved in the workshop?
+* (IM) List include all NWP centers, some meteorological services (such as 1 or two from Africa, South America, North America), commercial companies (software processing WSI, such as USA, Asia, Japan, China, Australia, Africa, IBM), key focal points (such as Africa, Asia), GISCs.
+
+
 
 ## Decisions
 
