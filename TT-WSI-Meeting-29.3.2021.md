@@ -26,6 +26,9 @@ MS Teams
 - Timo Proescholdt
 - Xiaoxia Chen
 
+### Not present
+- Remy Giraud (Chair SC-IMT)
+- Büßelberg Thorsten (Chair ET-OM)
 
 ## Agenda 
 
